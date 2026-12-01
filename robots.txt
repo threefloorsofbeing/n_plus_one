@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://threefloorsofbeing.github.io/n_plus_one/sitemap.xml
