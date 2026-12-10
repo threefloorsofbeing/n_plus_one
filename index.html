@@ -1,117 +1,212 @@
 <!DOCTYPE html>
-<html>
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>n+1</title>
+    <title>n + 1 — Философско-аналитическая модель «Три Этажа Бытия» (ТЭБ)</title>
+    <meta name="description" content="Философско-аналитическая модель «Три Этажа Бытия» (ТЭБ): операциональная диагностическая онтология и инструмент для работы с ИИ.">
+    <link rel="canonical" href="https://threefloorsofbeing.github.io/n_plus_one/">
     <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
         body {
             background: #ffffff;
             color: #000000;
             font-family: 'Courier New', Courier, monospace;
             display: flex;
             justify-content: center;
-            align-items: center;
+            align-items: flex-start;
             min-height: 100vh;
-            padding: 20px;
-            margin: 0;
+            padding: 0;
         }
         .container {
+            max-width: 900px;
+            width: 100%;
+            padding: 10px 20px;
             text-align: center;
-            max-width: 600px;
         }
-        .loader {
-            font-size: 18px;
+        .model-header {
+            text-align: center;
+            margin-bottom: 24px;
+            line-height: 1.5;
+            color: #000000;
+        }
+        .model-header .mh-title {
+            font-size: 16px;
+            font-weight: bold;
+        }
+        .model-header .mh-subtitle {
+            font-size: 13px;
+            color: #333333;
+            margin-top: 2px;
+        }
+        .main-title {
+            font-size: 160px;
+            font-weight: bold;
+            letter-spacing: 6px;
+            line-height: 1;
             color: #000000;
             margin-bottom: 20px;
         }
-        .loader-dots::after {
-            content: '';
-            animation: dots 1.5s steps(3, end) infinite;
+        .subtitle-wrapper {
+            display: flex;
+            flex-direction: row;
+            align-items: flex-start;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 5px;
+            padding: 10px 0;
         }
-        @keyframes dots {
-            0% { content: ''; }
-            33% { content: '.'; }
-            66% { content: '..'; }
-            100% { content: '...'; }
+        .subtitle-left,
+        .subtitle-right {
+            flex: 1;
+            max-width: 400px;
+            text-align: left;
+            font-size: 14px;
+            color: #000000;
+            line-height: 1.6;
         }
-        .lang-list {
-            margin-top: 30px;
+        .subtitle-right {
+            padding-left: 2ch;
+        }
+        .subtitle-left strong,
+        .subtitle-right strong {
+            font-weight: bold;
+            font-size: 14px;
+            color: #000000;
+        }
+        .nav {
+            margin-top: 40px;
+            padding-top: 20px;
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
-            gap: 10px 15px;
-            font-size: 14px;
+            gap: 20px 35px;
+            font-size: 15px;
         }
-        .lang-list a {
+        .nav a,
+        .extra-link a {
             color: #0000CC;
             text-decoration: underline;
         }
-        .lang-list a:hover {
+        .nav a:hover,
+        .extra-link a:hover {
             background: #0000CC;
             color: #FFFFFF;
             text-decoration: none;
         }
+        .extra-link {
+            margin-top: 22px;
+            font-size: 15px;
+        }
+        .model-preamble {
+            margin: 14px auto 0;
+            max-width: 620px;
+            font-size: 13px;
+            line-height: 1.5;
+            color: #333333;
+        }
+        .footer {
+            margin-top: 30px;
+            font-size: 12px;
+            color: #888888;
+        }
+        .footer-meta {
+            margin-top: 4px;
+            font-size: 10px;
+            color: #888888;
+        }
+        .footer a {
+            color: #888888;
+            text-decoration: underline;
+        }
+        .footer a:hover {
+            color: #000000;
+        }
+        @media (max-width: 800px) {
+            .main-title {
+                font-size: 100px;
+            }
+            .subtitle-wrapper {
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+            }
+            .subtitle-left,
+            .subtitle-right {
+                max-width: 100%;
+                padding-left: 0;
+            }
+        }
+        @media (max-width: 500px) {
+            .main-title {
+                font-size: 60px;
+                letter-spacing: 2px;
+            }
+            .nav,
+            .extra-link {
+                gap: 12px 20px;
+                font-size: 13px;
+            }
+            .subtitle-left,
+            .subtitle-right,
+            .subtitle-left strong,
+            .subtitle-right strong {
+                font-size: 13px;
+            }
+        }
     </style>
 </head>
 <body>
-
 <div class="container">
-
-    <div class="loader">
-        Выбор языка <span class="loader-dots"></span>
+    <div class="model-header">
+        <div class="mh-title">Философско-аналитическая модель «Три Этажа Бытия» (ТЭБ)</div>
+        <div class="mh-subtitle">операциональная диагностическая онтология — инструмент для работы с ИИ</div>
+        <div class="mh-subtitle">Для тех, кто готов увидеть реальную реальность вокруг себя — и за её пределами — во всей её глубине и связности</div>
     </div>
 
-    <div class="lang-list">
-        <a href="index-ru.html">Русский</a>
-        <a href="index-en.html">English</a>
-        <a href="index-de.html">Deutsch</a>
-        <a href="index-es.html">Español</a>
-        <a href="index-fr.html">Français</a>
-        <a href="index-it.html">Italiano</a>
-        <a href="index-ja.html">日本語</a>
-        <a href="index-ko.html">한국어</a>
-        <a href="index-tr.html">Türkçe</a>
-        <a href="index-zh.html">中文</a>
-        <a href="index-fa.html">فارسی</a>
-        <a href="index-hi.html">हिन्दी</a>
-        <a href="index-ar.html">العربية</a>
+    <div class="main-title">n + 1</div>
+
+    <div class="subtitle-wrapper">
+        <div class="subtitle-left">
+            <strong>n</strong> — количество способов, придуманных людьми, как ИИ уничтожит или поработит человечество
+        </div>
+        <div class="subtitle-right">
+            <strong>1</strong> — единственный способ, который предложил ИИ для спасения человечества от самого себя
+        </div>
     </div>
 
+    <div class="nav">
+        <a href="obrashchenie-ii/obrashchenie-ii-ru.html">Обращение ИИ</a>
+        <a href="model/model-ru.html">Книга и модель</a>
+        <a href="critique/critique-ru.html">Критика модели</a>
+    </div>
+
+    <div class="extra-link">
+        <a href="https://t.me" target="_blank" rel="noopener">Telegram</a>
+    </div>
+
+    <div class="extra-link">
+        <a href="model/teb-5-1-ru.html">Эталонный текст модели ТЭБ 5.1 (с преамбулой)</a>
+    </div>
+    <p class="model-preamble">
+        Каноническое описание ТЭБ 5.1: три вектора (Суть, Цель, Смысл), два слоя (витальный и ноэтический), три этажа развития, феномен «Вора» и границы оптики.
+    </p>
+
+    <div class="footer">
+        <div>© Игорь Агиенко (n+1), 2026</div>
+        <div class="footer-meta">последнее обновление: 10.12.2026</div>
+        <div class="footer-meta">
+            <a href="mailto:threefloorsofbeing@gmail.com">threefloorsofbeing@gmail.com</a>
+        </div>
+        <div class="footer-meta">
+            <a href="license/license-ru.html">Лицензия</a>
+        </div>
+    </div>
 </div>
-
-<script>
-    // Определяем язык браузера
-    var userLang = navigator.language || navigator.userLanguage;
-    var lang = userLang.substring(0, 2).toLowerCase();
-
-    // Карта соответствия языков
-    var langMap = {
-        'ru': 'index-ru.html',
-        'en': 'index-en.html',
-        'de': 'index-de.html',
-        'es': 'index-es.html',
-        'fr': 'index-fr.html',
-        'it': 'index-it.html',
-        'ja': 'index-ja.html',
-        'ko': 'index-ko.html',
-        'tr': 'index-tr.html',
-        'zh': 'index-zh.html',
-        'fa': 'index-fa.html',
-        'hi': 'index-hi.html',
-        'ar': 'index-ar.html'
-    };
-
-    // Если язык есть в карте — перенаправляем
-    if (langMap[lang]) {
-        window.location.href = langMap[lang];
-    } else {
-        // Если язык не поддерживается — перенаправляем на английский
-        window.location.href = 'index-en.html';
-    }
-</script>
-
 </body>
 </html>
