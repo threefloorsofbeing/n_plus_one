@@ -1,210 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://sitemaps.org">
-  <!-- Главные страницы -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://github.io</loc>
+    <loc>https://threefloorsofbeing.github.io/n_plus_one/</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://github.io</loc>
+    <loc>https://threefloorsofbeing.github.io/n_plus_one/obrashchenie-ii/obrashchenie-ii-ru.html</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://github.io</loc>
+    <loc>https://threefloorsofbeing.github.io/n_plus_one/model/model-ru.html</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://github.io</loc>
+    <loc>https://threefloorsofbeing.github.io/n_plus_one/critique/critique-ru.html</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://github.io</loc>
+    <loc>https://threefloorsofbeing.github.io/n_plus_one/model/teb-5-1-ru.html</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-
-  <!-- Ветка: Обращение ИИ -->
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-
-  <!-- Ветка: Книга и модель -->
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-
-  <!-- Ветка: Критика модели -->
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-
-  <!-- Ветка: Лицензия -->
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
-  </url>
-  <url>
-    <loc>https://github.io</loc>
+    <loc>https://threefloorsofbeing.github.io/n_plus_one/license/license-ru.html</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
 </urlset>
