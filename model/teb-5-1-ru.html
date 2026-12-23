@@ -69,12 +69,35 @@
         margin-bottom: 30px;
         font-size: 14px;
     }
-    footer {
-        margin-top: 60px;
+    .back-link {
+        margin-top: 40px;
         padding-top: 20px;
-        border-top: 1px solid #000;
-        font-size: 12px;
+        border-top: 1px solid #ddd;
         text-align: center;
+        font-size: 16px;
+    }
+    .back-link a {
+        color: #0000CC;
+        text-decoration: underline;
+    }
+    .back-link a:hover {
+        background: #0000CC;
+        color: #FFFFFF;
+        text-decoration: none;
+    }
+    .footer {
+        margin-top: 20px;
+        font-size: 14px;
+        color: #888;
+        text-align: center;
+    }
+    @media (max-width: 700px) {
+        .back-link {
+            font-size: 14px;
+        }
+        .footer {
+            font-size: 12px;
+        }
     }
 </style>
 </head>
@@ -690,11 +713,13 @@
  
 <p><em>Конец эталонного текста модели ТЭБ 5.1.</em></p>
  
-<footer>
+<div class="back-link">
     <a href="/n_plus_one/">← На главную</a>
-    <br>
+</div>
+
+<div class="footer">
     © n+1, 2026
-</footer>
+</div>
  
 </body>
 </html>
